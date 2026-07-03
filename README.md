@@ -1,6 +1,6 @@
 # 🛒 TecnoStoreBR  
 > **Plataforma de E-commerce de Hardware em React**
-
+![Screenshot da aplicação](screencapture.png)
 Um projeto de e-commerce construído como uma *Single Page Application (SPA)* que demonstra habilidades avançadas em desenvolvimento front-end moderno, consumo de APIs dinâmicas e **lógica de negócios focada no mundo real**.
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
